@@ -12,9 +12,9 @@ A responsive, six-page NGO-style website concept built with HTML5, CSS3 and vani
 
 ## Run locally
 1. Extract the ZIP file.
-2. Open the folder in Visual Studio Code.
+2. Open the folder in Visual Studio Code/pycharm.
 3. Open `index.html` in a browser, or use the Live Server extension.
-4. Internet access is required for Google Fonts and the remote Unsplash photographs. The logo is stored locally in `assets/logo.svg`.
+4. Internet access is required for Google Fonts and the remote Unsplash photographs. 
 
 ## Interactive features
 1. Responsive mobile navigation with accessible expanded state.
@@ -28,11 +28,7 @@ A responsive, six-page NGO-style website concept built with HTML5, CSS3 and vani
 This is an academic front-end demonstration. The organisation, programme descriptions and contact information are illustrative. No backend, database, email delivery, payment gateway or data storage is connected. Do not enter real payment information. Replace all sample details and obtain appropriate approvals before any real-world use.
 
 ## Deployment
-The project is static and can be hosted on GitHub Pages, Netlify or Vercel. See `docs/DEPLOYMENT.md`.
-
-## Assessment support
-See `docs/PROJECT_DOCUMENTATION.md`, `docs/TESTING_PLAN.md`, `docs/SITEMAP.md` and `docs/A3_PORTFOLIO_BOARDS.md` for project planning and portfolio guidance.
+The project is static and can be hosted on GitHub Pages, Netlify or Vercel. 
 
 
-## Local campaign image
-`assets/clean-water-salone.png` is the custom clean-water image used on the Home, Programs and Our Impact pages.
+
