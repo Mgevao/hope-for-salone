@@ -1,4 +1,7 @@
 # Hope for Salone — Advanced Web Design Project
+**Web Design** 
+**CLASS** DIT 1102
+**GROUP** 10
 
 A responsive, six-page NGO-style website concept built with HTML5, CSS3 and vanilla JavaScript for the Web Design 1 final project.
 
