@@ -2,6 +2,7 @@
 **Web Design** 
 **CLASS** DIT 1102
 **GROUP** 10
+**STUDENT NAME** sahr moses gevao, emanie beckley, kadiatu bintu kamara, Tarah s kamara, patrick johnson.
 
 A responsive, six-page NGO-style website concept built with HTML5, CSS3 and vanilla JavaScript for the Web Design 1 final project.
 
